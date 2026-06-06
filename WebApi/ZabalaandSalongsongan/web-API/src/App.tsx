@@ -5,7 +5,7 @@ import PersonList from "./components/PersonList";
 import type { Person } from "./types";
 import "./App.css";
 
-const API_URL = "http://192.168.1.100:5000/api/person";
+const API_URL = " http://localhost:5175/api/person";
 
 function App() {
   const [persons, setPersons] = useState<Person[]>([]);

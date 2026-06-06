@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import axios from "axios";
 import type { Person } from "../types";
 
-const API_URL = "http://192.168.1.100:5000/api/person";
+const API_URL = "http://localhost:5175/api/person";
 
 interface Props {
   refresh: () => void;
